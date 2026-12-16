@@ -16,5 +16,6 @@
   ],
   "homepage": "https://github.com/Leo5661/ui-motion-kit",
   "repository": "https://github.com/Leo5661/ui-motion-kit",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
 }
