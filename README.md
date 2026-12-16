@@ -66,8 +66,17 @@ The same names become `rise(i)` helpers in Reanimated, Framer Motion, SwiftUI, C
 
 ### Claude Code (plugin marketplace)
 
+From your terminal:
+
+```bash
+claude plugin marketplace add Leo5661/ui-motion-kit
+claude plugin install ui-motion-kit@ui-motion-kit
 ```
-/plugin marketplace add <github-user>/ui-motion-kit
+
+Or inside a Claude Code session:
+
+```
+/plugin marketplace add Leo5661/ui-motion-kit
 /plugin install ui-motion-kit@ui-motion-kit
 ```
 
@@ -92,7 +101,12 @@ later screen consistent.
 
 ## Updating
 
-In Claude Code, run `/plugin marketplace update ui-motion-kit` to get the latest version.
+Auto-update is off by default. To get the latest version:
+
+```bash
+claude plugin marketplace update ui-motion-kit
+claude plugin update ui-motion-kit@ui-motion-kit
+```
 
 ## License
 
