@@ -11,6 +11,12 @@ Six platform and library-agnostic skills that help Claude design and build apps 
 
 The skills are instructions only. They run no code, make no network requests and collect no data.
 
-Animated samples, example prompts and install steps: https://github.com/Leo5661/ui-motion-kit
+Install in Claude Code:
+
+```
+/plugin install ui-motion-kit --marketplace Leo5661/ui-motion-kit
+```
+
+Animated samples, example prompts and more install options: https://github.com/Leo5661/ui-motion-kit
 
 License: MIT.
