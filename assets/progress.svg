@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Progress ring and bar fill on a smooth spring, then a success check pops and draws">
+<title>Progress ring and bar fill on a smooth spring, then a success check pops and draws</title>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.g{transform-box:fill-box;transform-origin:center}
+
+@keyframes ring{0%{stroke-dashoffset:289.0}35%{stroke-dashoffset:80.9}86%{stroke-dashoffset:80.9;opacity:1}95%,100%{stroke-dashoffset:80.9;opacity:0}}
+.ring{animation:ring 5s cubic-bezier(.22,1,.36,1) infinite both}
+@keyframes bar{0%{transform:scaleX(0)}35%{transform:scaleX(.62)}86%{transform:scaleX(.62);opacity:1}95%,100%{transform:scaleX(.62);opacity:0}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:bar 5s cubic-bezier(.22,1,.36,1) .15s infinite both}
+@keyframes circ{0%,38%{opacity:0;transform:scale(.5)}46%{opacity:1;transform:scale(1)}86%{opacity:1;transform:scale(1)}95%,100%{opacity:0;transform:scale(1)}}
+.ok{animation:circ 5s cubic-bezier(.34,1.56,.64,1) infinite both}
+@keyframes draw{0%,44%{stroke-dashoffset:40}54%,100%{stroke-dashoffset:0}}
+.chk{stroke-dasharray:40;animation:draw 5s ease-out infinite both}
+@keyframes pct{0%,30%{opacity:0}38%,86%{opacity:1}95%,100%{opacity:0}}
+.pct{animation:pct 5s linear infinite both}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="360" height="200" rx="28" fill="#0A0A0B"/>
+
+<circle cx="90" cy="96" r="46" fill="none" stroke="#1D1D21" stroke-width="10"/>
+<circle class="ring" cx="90" cy="96" r="46" fill="none" stroke="#10C28E" stroke-width="10" stroke-linecap="round" stroke-dasharray="289.0" transform="rotate(-90 90 96)"/>
+<text class="pct mono" x="90" y="103" fill="#F4F4F2" font-size="20" font-weight="700" text-anchor="middle">72%</text>
+<text x="90" y="170" fill="#A3A3AC" font-size="12" text-anchor="middle">Trip budget used</text>
+<rect x="170" y="70" width="150" height="10" rx="5" fill="#1D1D21"/>
+<rect class="bar" x="170" y="70" width="150" height="10" rx="5" fill="#FF5A1F"/>
+<text x="170" y="60" fill="#A3A3AC" font-size="12">Paid back</text>
+<g class="g ok"><circle cx="245" cy="132" r="24" fill="#34D48A"/></g>
+<path class="chk" d="M234 132l8 8 14-15" fill="none" stroke="#0A0A0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="pct" x="245" y="178" fill="#34D48A" font-size="12" font-weight="600" text-anchor="middle">Settled!</text>
+
+</svg>

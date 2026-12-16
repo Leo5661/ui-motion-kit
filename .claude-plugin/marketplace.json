@@ -1,15 +1,34 @@
 {
   "name": "ui-motion-kit",
-  "owner": { "name": "Leo5661" },
+  "owner": {
+    "name": "Leo5661"
+  },
   "metadata": {
-    "description": "Platform-agnostic skills for premium, consistent UI motion: a motion system, design tokens, micro-interactions, animated mockups, intro stories and UI states."
+    "description": "Platform-agnostic skills for premium, consistent UI motion: a motion system, design tokens, micro-interactions, animated mockups, intro stories and UI states.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "ui-motion-kit",
       "source": "./plugins/ui-motion-kit",
       "description": "Motion system + companion design skills for any platform or UI library.",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "author": {
+        "name": "Leo5661"
+      },
+      "homepage": "https://github.com/Leo5661/ui-motion-kit",
+      "repository": "https://github.com/Leo5661/ui-motion-kit",
+      "keywords": [
+        "animation",
+        "motion",
+        "design-system",
+        "ui",
+        "ux",
+        "design-tokens",
+        "micro-interactions",
+        "onboarding"
+      ],
+      "category": "design"
     }
   ]
 }

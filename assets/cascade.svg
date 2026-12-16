@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="604" viewBox="0 0 320 604" role="img" aria-label="Screen entrance: blocks rise in a staggered cascade and the action button pops">
+<title>Screen entrance: blocks rise in a staggered cascade and the action button pops</title>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.g{transform-box:fill-box;transform-origin:center}
+
+@keyframes rise{0%{opacity:0;transform:translateY(18px)}10%{opacity:1;transform:translateY(0)}86%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+@keyframes pop{0%{opacity:0;transform:scale(.55)}9%{opacity:1;transform:scale(1)}86%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(1)}}
+.r{animation:rise 6s cubic-bezier(.22,1,.36,1) infinite both}
+.p{animation:pop 6s cubic-bezier(.34,1.56,.64,1) infinite both}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="320" height="604" rx="28" fill="#0A0A0B"/>
+
+<g class="g r" style="animation-delay:0.25s"><text x="28" y="56" fill="#55555E" font-size="13">Good evening</text>
+<text x="28" y="82" fill="#F4F4F2" font-size="24" font-weight="700">Hi, Sam</text></g>
+<g class="g r" style="animation-delay:0.32s"><rect x="20" y="104" width="280" height="118" rx="24" fill="#16161A" stroke="#ffffff14"/>
+<text x="40" y="136" fill="#A3A3AC" font-size="13">You’re owed</text>
+<text x="40" y="176" fill="#34D48A" font-size="34" font-weight="700" class="mono">$248.50</text>
+<rect x="40" y="190" width="112" height="20" rx="10" fill="#34D48A22"/><text x="50" y="204" fill="#34D48A" font-size="11" font-weight="600">across 3 groups</text></g>
+<g class="g r" style="animation-delay:0.39s"><text x="28" y="258" fill="#55555E" font-size="11" font-weight="600" letter-spacing="1.2">ACTIVITY</text></g>
+<g class="g r" style="animation-delay:0.46s"><rect x="20" y="272" width="280" height="56" rx="18" fill="#16161A"/>
+<rect x="32" y="282" width="36" height="36" rx="11" fill="#10C28E"/>
+<text x="80" y="297" fill="#F4F4F2" font-size="14" font-weight="600">Goa trip</text>
+<text x="80" y="315" fill="#55555E" font-size="12">You paid dinner</text>
+<text x="286" y="305" fill="#34D48A" font-size="14" font-weight="600" text-anchor="end" class="mono">+$42.00</text></g>
+<g class="g r" style="animation-delay:0.53s"><rect x="20" y="338" width="280" height="56" rx="18" fill="#16161A"/>
+<rect x="32" y="348" width="36" height="36" rx="11" fill="#4AA8FF"/>
+<text x="80" y="363" fill="#F4F4F2" font-size="14" font-weight="600">Flat 4B</text>
+<text x="80" y="381" fill="#55555E" font-size="12">Electricity bill</text>
+<text x="286" y="371" fill="#FF5C77" font-size="14" font-weight="600" text-anchor="end" class="mono">−$18.30</text></g>
+<g class="g r" style="animation-delay:0.60s"><rect x="20" y="404" width="280" height="56" rx="18" fill="#16161A"/>
+<rect x="32" y="414" width="36" height="36" rx="11" fill="#FFB224"/>
+<text x="80" y="429" fill="#F4F4F2" font-size="14" font-weight="600">Sam &amp; Alex</text>
+<text x="80" y="447" fill="#55555E" font-size="12">Groceries</text>
+<text x="286" y="437" fill="#34D48A" font-size="14" font-weight="600" text-anchor="end" class="mono">+$12.75</text></g>
+<g class="g r" style="animation-delay:0.67s"><rect x="20" y="470" width="280" height="56" rx="18" fill="#16161A"/>
+<rect x="32" y="480" width="36" height="36" rx="11" fill="#C9A7FF"/>
+<text x="80" y="495" fill="#F4F4F2" font-size="14" font-weight="600">Climbing club</text>
+<text x="80" y="513" fill="#55555E" font-size="12">Gear rental</text>
+<text x="286" y="503" fill="#55555E" font-size="14" font-weight="600" text-anchor="end" class="mono">settled</text></g>
+<g class="g p" style="animation-delay:0.81s"><circle cx="268" cy="560" r="26" fill="#FF5A1F"/>
+<path d="M268 549v22M257 560h22" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+
+</svg>
