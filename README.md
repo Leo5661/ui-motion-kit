@@ -1,6 +1,6 @@
 # UI Motion Kit
 
-Six platform- and library-agnostic skills for Claude that make apps feel premium and consistent:
+Six platform and library-agnostic skills for Claude that make apps feel premium and consistent:
 
 | Skill | What it does |
 |---|---|
