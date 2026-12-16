@@ -1,6 +1,27 @@
 # UI Motion Kit
 
-Six platform and library-agnostic skills for Claude that make apps feel premium and consistent:
+Six platform and library-agnostic skills for Claude that make apps feel premium and consistent.
+
+<p align="center">
+  <img src="assets/cascade.svg" width="300" alt="Screen entrance: blocks rise in a staggered cascade and the action button pops">
+  &nbsp;
+  <img src="assets/intro-story.svg" width="300" alt="Intro story: segmented progress bars fill while scenes pop and rise in turn">
+</p>
+
+## What it can do
+
+Every sample below is built only from the kit's tokens and presets: one spring set, one stagger, four entrance styles.
+
+| | |
+|---|---|
+| <img src="assets/micro-interactions.svg" width="380" alt="Chevron trail, light sweep and press on a button, a toggle and a segmented control"> | **Micro-interactions** — the main button has a chevron trail, a light sweep and a press scale of 0.96. The toggle and segmented control move on the *snappy* spring. |
+| <img src="assets/odometer.svg" width="360" alt="Odometer: digit columns roll to the value"> | **Rolling numbers** — each digit column rolls to its value, right to left, on the *smooth* spring. The chip *pops* in after. |
+| <img src="assets/progress.svg" width="360" alt="Progress ring and bar fill, then a success check pops and draws"> | **Progress and success** — the ring and bar fill when they appear. Success is the only playful moment: a *bouncy* pop and a check that draws itself. |
+| <img src="assets/ui-states.svg" width="360" alt="Shimmer skeleton replaced by content rising in"> | **UI states** — the skeleton matches the final layout, and content replaces it with a staggered *rise*. Never a full-screen spinner. |
+
+The samples are animated SVGs. With *reduce motion* on, they stop moving.
+
+## The skills
 
 | Skill | What it does |
 |---|---|
@@ -13,6 +34,33 @@ Six platform and library-agnostic skills for Claude that make apps feel premium 
 
 They work together: `design-tokens` → `motion-system` → `micro-interactions` → `animated-mockups` → build screens,
 checking each with `ui-states`. Each also works alone.
+
+## Example prompts
+
+| Ask | Skill | You get |
+|---|---|---|
+| "Add animations to this app, it feels flat." | `motion-system` | A motion tokens file, `rise / slide / pop / fade` helpers in your stack's animation library, one key screen converted, and a pass/fail checklist. Then it waits for your OK before the rest. |
+| "Set up a design system with dark and light mode." | `design-tokens` | An audit of hard-coded colours, a raw palette plus semantic tokens with dark and light values, a type scale, spacing, radius, a theme provider and a reference page. |
+| "Make our buttons and toggles feel premium." | `micro-interactions` | Pressable, button, toggle, chips, odometer, progress, success check, error shake and toast components, plus a showcase screen of every state. |
+| "Mock up the checkout flow so we can see how it moves." | `animated-mockups` | One shared animation stylesheet and HTML mock screens that loop their entrance every 7–9 s, with dark and light copies. |
+| "Build onboarding that shows the three main features." | `intro-stories` | Three to five auto-playing scenes with segmented progress, tap to go forward or back, hold to pause, skip, and one final action. |
+| "This list just shows a spinner — fix the states." | `ui-states` | Skeleton, empty, error, offline, partial and success states for each data source on the screen. |
+
+A typical first output from `motion-system` (shown here for a web app using CSS):
+
+```css
+:root {
+  --spring-smooth: linear(0, 0.42 12%, 0.82 26%, 0.97 40%, 1.01 55%, 1);
+  --spring-bouncy: cubic-bezier(.34, 1.56, .64, 1);
+  --stagger: 45ms;
+  --press-scale: .96;
+}
+.rise { animation: rise 480ms var(--spring-smooth) both; animation-delay: calc(var(--i) * var(--stagger)); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .rise { animation: fade 160ms both; } }
+```
+
+The same names become `rise(i)` helpers in Reanimated, Framer Motion, SwiftUI, Compose or Flutter.
 
 ## Install
 
@@ -41,3 +89,11 @@ matching skill. In Claude Code you can also call one directly, e.g. `/ui-motion-
 
 Start every project with: *"Show me one screen with the full motion kit first."* Agreeing on one screen keeps every
 later screen consistent.
+
+## Updating
+
+In Claude Code, run `/plugin marketplace update ui-motion-kit` to get the latest version.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
