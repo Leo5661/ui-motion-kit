@@ -2,6 +2,8 @@
 
 Six platform and library-agnostic skills for Claude that make apps feel premium and consistent.
 
+**[Add it from the Claude directory](https://claude.ai/customize/plugins/id/524a9036-5ac2-41fa-ab75-bbb1d9da0128%40anthropic-plugin-directory?via=directory)**, or see [Install](#install) for Claude Code commands.
+
 <p align="center">
   <img src="assets/cascade.svg" width="300" alt="Screen entrance: blocks rise in a staggered cascade and the action button pops">
   &nbsp;
@@ -63,6 +65,10 @@ A typical first output from `motion-system` (shown here for a web app using CSS)
 The same names become `rise(i)` helpers in Reanimated, Framer Motion, SwiftUI, Compose or Flutter.
 
 ## Install
+
+### Claude directory (Claude apps, Cowork and Claude Code)
+
+Open [UI Motion Kit in the Claude directory](https://claude.ai/customize/plugins/id/524a9036-5ac2-41fa-ab75-bbb1d9da0128%40anthropic-plugin-directory?via=directory) and select **Add**.
 
 ### Claude Code (plugin marketplace)
 
